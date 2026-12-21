@@ -1,6 +1,6 @@
-<!-- Banner Image (You can upload your own banner image to this repo and replace the link below) -->
+<!-- Banner Image (Fixed: replaced & with 'and' so the SVG loads cleanly) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=AYUSH%20GUPTA&fontSize=55&fontColor=64ffda&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%26%20MACHINE%20LEARNING%20ENTHUSIAST&descAlignY=58&descSize=16&descColor=ffffff" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=AYUSH%20GUPTA&fontSize=55&fontColor=64ffda&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20and%20MACHINE%20LEARNING%20ENTHUSIAST&descAlignY=58&descSize=16&descColor=ffffff" width="100%"/>
 </div>
 
 ### 👋 Hi, I'm Ayush Gupta! | Software Engineer & Student
