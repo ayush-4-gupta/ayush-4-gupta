@@ -1,16 +1,18 @@
 <!-- Banner Image (Fixed: replaced & with 'and' so the SVG loads cleanly) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=AYUSH%20GUPTA&fontSize=55&fontColor=64ffda&animation=fadeIn&fontAlignY=38&desc=QA%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER%20and%20ML%20ENTHUSIAST&descAlignY=58&descSize=16&descColor=ffffff" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=AYUSH%20GUPTA&fontSize=55&fontColor=64ffda&animation=fadeIn&fontAlignY=38&desc=QA%20ENGINEER%20%7C%20DATA%20SCIENTIST%20and%20AI%20ENGINEER&descAlignY=58&descSize=16&descColor=ffffff" width="100%"/>
 </div>
 
-### 👋 Hi, I'm Ayush Gupta! | QA Engineer & Developer
+### 👋 Hi, I'm Ayush Gupta! | QA Engineer, Data Scientist & AI Engineer
 
 - 💼 Currently working as a **QA Engineer** in an IT company
+- 🏆 **Certified Data Scientist & AI Engineer** *(IBAC Certified)*
 - 🔍 Focused on **Manual & Automation Testing**, **Bug Tracking**, and **Software Quality**
-- 🌱 Building automation tools, scripts, and web apps with **Python**, **TypeScript**, and **JavaScript**
+- 🌱 Building automation tools, AI/ML models, and web apps with **Python**, **TypeScript**, and **JavaScript**
 
 <!-- Tech Stack Badges -->
 <p align="left">
+  <img src="https://img.shields.io/badge/IBAC_Certified-Data_Science_&_AI-0A66C2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
