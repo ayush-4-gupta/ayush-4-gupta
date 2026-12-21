@@ -33,3 +33,25 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayush-4-gupta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayush-4-gupta&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </p>
+
+
+
+<!-- Connect With Me Badges -->
+<h3 align="left">🤝 Connect with me:</h3>
+<p align="left">
+  <a href="www.linkedin.com/in/ayush-gupta-b71158296" target="blank">
+    <img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ayushlucky2021@gmail.com">
+    <img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+<!-- Contribution Streak & Profile Views -->
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayush-4-gupta&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ayush-4-gupta&label=Profile%20views&color=0e75b6&style=flat" alt="ayush-4-gupta" />
+</p>
